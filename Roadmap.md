@@ -3,8 +3,8 @@ In no specific order ...
 
 ### Scheduler
 
-- Refactor into Timer + Scheduler ([started here](https://github.com/cujojs/most/tree/refactor-scheduler-timer))
-  - Rework TestScheduler into TestTimer + Scheduler
+- ~~Refactor into Timer + Scheduler~~
+  - ~~Rework TestScheduler into TestTimer + Scheduler~~
 - Investigate hash wheel as new data structure for Scheduler
 - Expose Scheduler constructor or createScheduler smart constructor
 - Expose defaultScheduler as most.defaultScheduler
