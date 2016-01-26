@@ -24,13 +24,13 @@ In no specific order ...
       }`
 - Consider providing observe/drain/reduce variants that allow passing in a scheduler.
 - Implement ES7 Observable spec
-- Add `useCapture` flag to fromEvent
+- ~~Add `useCapture` flag to fromEvent~~
 
 ### Promises
 
-- "Bring your own promise"
-  - remove when.js dep, depend on global Promise
-- Add info to README pointing to creed, when.js, bluebird, rsvp for polyfill if needed
+- ~~"Bring your own promise"~~
+  - ~~remove when.js dep, depend on global Promise~~
+- ~~Add info to README pointing to creed, when.js, bluebird, rsvp for polyfill if needed~~
 
 ### Tooling
 
