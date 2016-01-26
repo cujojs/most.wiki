@@ -42,4 +42,4 @@ In no specific order ...
 ### Modularity / Packaging
 
 - Discuss @most/core and moving more groups of functionality to @most/* packages.
-- Create @most/dom, which will provide convenience methods for dom events--basically wrappers around fromEvent--like: `import { click } from '@most/dom'; const clicks = click(node);`
+- ~~Create @most/dom, which will provide convenience methods for dom events--basically wrappers around fromEvent--like: `import { click } from '@most/dom'; const clicks = click(node);`~~
