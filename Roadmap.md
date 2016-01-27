@@ -24,6 +24,7 @@ In no specific order ...
       }`
 - Consider providing observe/drain/reduce variants that allow passing in a scheduler.
 - Implement ES7 Observable spec
+- Decide whether function APIs should be pre-curried.
 - ~~Add `useCapture` flag to fromEvent~~
 
 ### Promises
