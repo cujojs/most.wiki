@@ -1,5 +1,3 @@
-# Architecture
-
 ## Types
 
 ### Time
