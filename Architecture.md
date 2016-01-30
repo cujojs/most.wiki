@@ -80,6 +80,7 @@ type ScheduledTask {
 type Disposable = {
   dispose: () => ?Promise<any>
 }
+```
 
 ## Source and sink chains
 
