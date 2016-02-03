@@ -22,8 +22,10 @@ In no specific order ...
         end   :: Handler b,
         error :: Handler Error
       }`
+- Improve `sample` or provide a variant that passes the *sampler* value in addition to all the *sampled* values
+  - possibly by deprecating `sample` and providing `@most/sample` to avoid backcompat issues.
 - Consider providing observe/drain/reduce variants that allow passing in a scheduler.
-- Implement ES7 Observable spec
+- Implement ES7 Observable spec?
 - Decide whether function APIs should be pre-curried.
 - ~~Add `useCapture` flag to fromEvent~~
 
