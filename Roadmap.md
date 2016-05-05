@@ -10,7 +10,7 @@
   - ✅ remove when.js dep, depend on global Promise
   - ✅ Add info to README pointing to creed, when.js, bluebird, rsvp for polyfill if needed
 - ✅ Add `useCapture` flag to fromEvent
-- ⬜ S7 Observable *interop* via `[Symbol.observable]`, `subscribe`, and `from`
+- ⬜ ES7 Observable *interop* via `[Symbol.observable]`, `subscribe`, `of`, and `from`
 - ⬜ Create Typescript definition
 
 ### Post 1.0
