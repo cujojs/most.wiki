@@ -15,6 +15,8 @@
 
 ### Post 1.0
 
+Things that are being evaluated, and may happen after 1.0.0 is released.  Depending on the nature of the change, some things may happen in 1.x.x releases, and others in x.0.0 releases (based on semver).
+
 #### Scheduler
 
 - Investigate hash wheel as new data structure for Scheduler
@@ -23,6 +25,7 @@
 
 ### APIs
 
+- Autocurry public functional API
 - Expose slightly lower level API than observe/drain/reduce
   - Doesn't involve promises
   - Allows configurable scheduler
