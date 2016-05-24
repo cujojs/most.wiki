@@ -11,8 +11,8 @@
   - ✅ Add info to README pointing to creed, when.js, bluebird, rsvp for polyfill if needed
 - ✅ Add `useCapture` flag to fromEvent
 - ✅ Draft ES Observable *interop* via `[Symbol.observable]`, `subscribe`, `of`, and `from`
+- ✅ Create Typescript definition
 - ⬜ Move `most.create` to separate package
-- ⬜ Create Typescript definition
 
 ### Post 1.0
 
