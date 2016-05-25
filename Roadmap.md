@@ -13,6 +13,7 @@
 - ✅ Draft ES Observable *interop* via `[Symbol.observable]`, `subscribe`, `of`, and `from`
 - ✅ Create Typescript definition
 - ⬜ Move `most.create` to separate package
+- ⬜ Remove deprecated functions and methods
 
 ### Post 1.0
 
