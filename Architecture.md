@@ -63,7 +63,7 @@ type Scheduler = {
 
 type Task = {
   run: (t:Time) => void
-  error: (e:Error) => void
+  error: (t:Time, e:Error) => void
   dispose: () => ?Promise<any>
 }
 
