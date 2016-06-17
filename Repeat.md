@@ -1,5 +1,3 @@
-### Code
-
 ```es6
 import { empty, continueWith } from 'most'
 
