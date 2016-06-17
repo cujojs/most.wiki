@@ -1,3 +1,5 @@
+Repeat the behavior of a stream N times.
+
 ```es6
 import { empty, continueWith } from 'most'
 
