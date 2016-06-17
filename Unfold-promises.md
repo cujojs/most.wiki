@@ -32,6 +32,6 @@ unfold(urls =>
     ? { done: true }
     : fetch(urls[0]).then(content => {
         return { value: content, seed: urls.slice(1) }
-			}, urls))
+	}, urls))
 .observe(x => console.log(x));
 ```
