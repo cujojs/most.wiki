@@ -1,3 +1,5 @@
+### Code
+
 ```es6
 import { empty, continueWith } from 'most'
 
@@ -10,8 +12,11 @@ const repeat = (n, stream) =>
   n <= 0 ? empty()
     : n === 1 ? stream
     : continueWith(() => repeat(n - 1, stream), stream)
+```
 
-// Usage:
+### Example
+
+```es6
 import { from } from 'most'
 
 const s = from([1,2,3])
