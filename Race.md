@@ -24,6 +24,7 @@ import { periodic } from 'most'
 const a = periodic(100, 'a').delay(1)
 const b = periodic(100, 'b')
 
+// b wins the race
 // emits infinitely many bs and no as
 race(a, b).observe(b => console.log(b));
 ```
