@@ -9,5 +9,5 @@ const container = document.querySelector('.container')
 
 click(container)
     .filter(e => e.target.matches('.hello'))
-    .observe(e => console.log(e.target.textContent)
+    .observe(e => console.log(e.target.textContent))
 ```
