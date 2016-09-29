@@ -1,4 +1,12 @@
-### 1.0
+## 2.0
+
+- Curry public API
+- Port source and tests fully to ES6
+- Implement Fantasy Land and Static Land 1.0
+- Implement Fantasy/Static Land Extend
+- Possibly: move to synchronous Disposer model (may reduce mem/cpu by avoiding promises)
+
+## 1.0
 
 - ✅ Refactor into Timer + Scheduler
   - ✅ Rework TestScheduler into TestTimer + Scheduler
@@ -13,13 +21,13 @@
 - ✅ Draft ES Observable *interop* via `[Symbol.observable]`, `subscribe`, `of`, and `from`
 - ✅ Create Typescript definition
 - ✅ Move `most.create` to separate package
-- ⬜ Remove deprecated functions and methods
+- ✅ Remove deprecated functions and methods
 
-### Post 1.0
+## Other possible features
 
 Things that are being evaluated, and may happen after 1.0.0 is released.  Depending on the nature of the change, some things may happen in 1.x.x releases, and others in x.0.0 releases (based on semver).
 
-#### Scheduler
+### Scheduler
 
 - Investigate hash wheel as new data structure for Scheduler
 - Expose Scheduler constructor or createScheduler smart constructor
@@ -27,7 +35,6 @@ Things that are being evaluated, and may happen after 1.0.0 is released.  Depend
 
 ### APIs
 
-- Autocurry public functional API
 - Expose slightly lower level API than observe/drain/reduce
   - Doesn't involve promises
   - Allows configurable scheduler
@@ -40,8 +47,7 @@ Things that are being evaluated, and may happen after 1.0.0 is released.  Depend
         error :: Handler Error
       }`
 - Consider providing observe/drain/reduce variants that allow passing in a scheduler.
-- Implement full ES7 Observable spec?
-- Decide whether function APIs should be pre-curried.
+- Implement full ES Observable spec?
 
 ### Tooling
 
