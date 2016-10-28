@@ -2,9 +2,11 @@
 
 - Curry public API
 - Port source and tests fully to ES6
-- Implement Fantasy Land and Static Land 1.0
-- Implement Fantasy/Static Land Extend
 - Possibly: move to synchronous Disposer model (may reduce mem/cpu by avoiding promises)
+
+## 1.1.0
+- Implement Fantasy Land 2.0
+- Implement Fantasy/Static Land Extend
 
 ## 1.0
 
