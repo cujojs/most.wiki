@@ -13,4 +13,4 @@ These recipes show how to use existing operations to build new ones, how to solv
 ## Promises
 
 * [[Unfold promises]] - Build a stream functionally using promises
-* [[Ignore Errors]] - Yolo
+* [[Ignore Errors]] - Filter out and silently ignore rejected promises
