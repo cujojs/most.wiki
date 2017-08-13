@@ -3,6 +3,7 @@ These recipes show how to use existing operations to build new ones, how to solv
 ## General
 
 * [[Repeat]] - Repeat the behavior of a stream N times
+* [[Retry]] - Retry a stream up to N times after failures
 * [[Pairwise]] - Create a stream of pairs `[previous value, current value]`
 * [[Race]] - Pick the stream with the earliest first event
 
