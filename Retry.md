@@ -8,7 +8,7 @@ import { throwError, recoverWith } from 'most'
 // stream up to n times after errors. n must be >= 0.
 // When n === 0, the returned stream will be indistinguishable
 // from the input stream.
-const repeat = (n, stream) =>
+const retry = (n, stream) =>
   recoverWith(e => n <= 0 ? throwError(e) : retry(n - 1, stream),
     stream)
 ```
