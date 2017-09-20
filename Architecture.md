@@ -33,7 +33,7 @@ A source's `run` method must return a disposable.
 
 Some sources are simple and just store parameters which get passed wholesale to a sink.  Other sources do more, especially in the case of sources that need to combine multiple streams, or deal with higher order streams.
 
-Some sources ultimately *produce* events, such as from DOM events.  A producer source *must never* produce an event in the same call stack as its `run` method is called.  It must begin producing items asynchronously.  In some cases, this comes for free, such as DOM events.  In other cases, it must be done explicitly, such as values from an array.  A scheduler provides several ways to schedule asynchronous tasks.
+Some sources ultimately *produce* events, such as from DOM events.  A producer source *must never* produce an event in the same call stack as its `run` method is called.  It must begin producing items asynchronously.  In some cases, this comes for free, such as with DOM events.  In other cases, it must be done explicitly, such as with values from an array.  A scheduler provides several ways to schedule asynchronous tasks.
 
 ### Sink
 
