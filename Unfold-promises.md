@@ -1,4 +1,4 @@
-In this example we use [most.unfold](../api.md#mostunfold) to help deal with promises.
+In this example we use [most.unfold](/cujojs/most/blob/master/docs/api.md#mostunfold) to help deal with promises.
 
 We build up a stream of urls by providing `most.unfold` creator with a seed
 or an array of urls.
