@@ -27,7 +27,7 @@ type Source<A> = {
 }
 ```
 
-A source represents a view of events over time.  It's single method, `run`, arranges to propagate events to the provided `sink`.  If it needs to deal with time, it can use `scheduler`, which has methods for knowing the current time, and scheduling future tasks in a more efficient way than using `setTimeout` directly.
+A source represents a view of events over time.  Its single method, `run`, arranges to propagate events to the provided `sink`.  If it needs to deal with time, it can use `scheduler`, which has methods for knowing the current time, and scheduling future tasks in a more efficient way than using `setTimeout` directly.
 
 A source's `run` method must return a disposable.
 
